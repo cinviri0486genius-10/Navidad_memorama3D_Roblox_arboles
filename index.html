@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama 3D Navideño - Roblox Studio & Lua</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <!-- Lienzo para el efecto de nieve -->
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- Decoración de luces navideñas superiores -->
+    <div class="christmas-lights">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="game-container">
+        <header>
+            <h1 class="title-3d">🎄 Roblox Studio & Lua 3D 🎄</h1>
+            <div class="stats-bar">
+                <div class="stat-box">Movimientos: <span id="moves">0</span></div>
+                <div class="stat-box">Pares: <span id="pairs">0</span> / 12</div>
+                <button id="restart-btn">🔄 Reiniciar</button>
+            </div>
+        </header>
+
+        <!-- Tablero de juego (24 cartas = 12 pares) -->
+        <main class="memory-grid" id="memory-grid"></main>
+    </div>
+
+    <!-- Modal de Victoria -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>🎅 ¡Feliz Navidad Dev! 🎅</h2>
+            <p>¡Completaste todos los pares de Roblox y Lua!</p>
+            <p class="final-score">Movimientos totales: <span id="final-moves">0</span></p>
+            <button id="play-again-btn">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
